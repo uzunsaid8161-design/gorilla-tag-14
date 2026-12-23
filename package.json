@@ -1,0 +1,1 @@
+{"name":"banana-tag-vr","version":"1.0.0","type":"module","scripts":{"start":"node server.js","quest":"node tunnel.js"},"dependencies":{"selfsigned":"^5.5.0","three":"^0.188.0","ws":"^8.23.0"}}

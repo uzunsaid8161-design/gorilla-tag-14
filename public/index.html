@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banana Tag VR</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/addons/"}}</script>
+</head>
+<body>
+<div id="hud" hidden><div id="status"></div><div id="board"></div><button id="menuBtn">Menü (Esc)</button></div>
+<div id="loading"><i style="left:0%;animation-delay:-0s;animation-duration:6s;font-size:10px">❄</i><i style="left:37%;animation-delay:-7s;animation-duration:7s;font-size:15px">❄</i><i style="left:74%;animation-delay:-3s;animation-duration:8s;font-size:20px">❄</i><i style="left:11%;animation-delay:-10s;animation-duration:9s;font-size:25px">❄</i><i style="left:48%;animation-delay:-6s;animation-duration:10s;font-size:12px">❄</i><i style="left:85%;animation-delay:-2s;animation-duration:11s;font-size:17px">❄</i><i style="left:22%;animation-delay:-9s;animation-duration:6s;font-size:22px">❄</i><i style="left:59%;animation-delay:-5s;animation-duration:7s;font-size:27px">❄</i><i style="left:96%;animation-delay:-1s;animation-duration:8s;font-size:14px">❄</i><i style="left:33%;animation-delay:-8s;animation-duration:9s;font-size:19px">❄</i><i style="left:70%;animation-delay:-4s;animation-duration:10s;font-size:24px">❄</i><i style="left:7%;animation-delay:-0s;animation-duration:11s;font-size:11px">❄</i><i style="left:44%;animation-delay:-7s;animation-duration:6s;font-size:16px">❄</i><i style="left:81%;animation-delay:-3s;animation-duration:7s;font-size:21px">❄</i><i style="left:18%;animation-delay:-10s;animation-duration:8s;font-size:26px">❄</i><i style="left:55%;animation-delay:-6s;animation-duration:9s;font-size:13px">❄</i><i style="left:92%;animation-delay:-2s;animation-duration:10s;font-size:18px">❄</i><i style="left:29%;animation-delay:-9s;animation-duration:11s;font-size:23px">❄</i><i style="left:66%;animation-delay:-5s;animation-duration:6s;font-size:10px">❄</i><i style="left:3%;animation-delay:-1s;animation-duration:7s;font-size:15px">❄</i><i style="left:40%;animation-delay:-8s;animation-duration:8s;font-size:20px">❄</i><i style="left:77%;animation-delay:-4s;animation-duration:9s;font-size:25px">❄</i><i style="left:14%;animation-delay:-0s;animation-duration:10s;font-size:12px">❄</i><i style="left:51%;animation-delay:-7s;animation-duration:11s;font-size:17px">❄</i><i style="left:88%;animation-delay:-3s;animation-duration:6s;font-size:22px">❄</i><i style="left:25%;animation-delay:-10s;animation-duration:7s;font-size:27px">❄</i><i style="left:62%;animation-delay:-6s;animation-duration:8s;font-size:14px">❄</i><i style="left:99%;animation-delay:-2s;animation-duration:9s;font-size:19px">❄</i><i style="left:36%;animation-delay:-9s;animation-duration:10s;font-size:24px">❄</i><i style="left:73%;animation-delay:-5s;animation-duration:11s;font-size:11px">❄</i><i style="left:10%;animation-delay:-1s;animation-duration:6s;font-size:16px">❄</i><i style="left:47%;animation-delay:-8s;animation-duration:7s;font-size:21px">❄</i><i style="left:84%;animation-delay:-4s;animation-duration:8s;font-size:26px">❄</i><i style="left:21%;animation-delay:-0s;animation-duration:9s;font-size:13px">❄</i><i style="left:58%;animation-delay:-7s;animation-duration:10s;font-size:18px">❄</i><i style="left:95%;animation-delay:-3s;animation-duration:11s;font-size:23px">❄</i><div><h2>Frohe Weihnachten!</h2><p>Die Gorillas schmücken den Wald…</p><div class="lights"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="ape" style="animation-delay:-0s;width:130px"><svg viewBox="0 0 100 80"><ellipse cx="45" cy="46" rx="30" ry="24" fill="#3a2a24"/><g class="a"><rect x="58" y="42" width="14" height="36" rx="7" fill="#2a1d19"/></g><g class="b"><rect x="22" y="42" width="14" height="36" rx="7" fill="#4a362e"/></g><circle cx="72" cy="30" r="18" fill="#3a2a24"/><ellipse cx="78" cy="35" rx="11" ry="10" fill="#8a6a5c"/><circle cx="76" cy="30" r="2.5"/><circle cx="85" cy="30" r="2.5"/><path d="M58 18Q70-4 86 16Z" fill="#d01828"/><rect x="57" y="15" width="31" height="6" rx="3" fill="#fff"/><circle cx="58" cy="17" r="5" fill="#fff"/></svg></div><div class="ape" style="animation-delay:-3s;width:90px"><svg viewBox="0 0 100 80"><ellipse cx="45" cy="46" rx="30" ry="24" fill="#3a2a24"/><g class="a"><rect x="58" y="42" width="14" height="36" rx="7" fill="#2a1d19"/></g><g class="b"><rect x="22" y="42" width="14" height="36" rx="7" fill="#4a362e"/></g><circle cx="72" cy="30" r="18" fill="#3a2a24"/><ellipse cx="78" cy="35" rx="11" ry="10" fill="#8a6a5c"/><circle cx="76" cy="30" r="2.5"/><circle cx="85" cy="30" r="2.5"/><path d="M58 18Q70-4 86 16Z" fill="#d01828"/><rect x="57" y="15" width="31" height="6" rx="3" fill="#fff"/><circle cx="58" cy="17" r="5" fill="#fff"/></svg></div><div class="ape" style="animation-delay:-6.5s;width:110px"><svg viewBox="0 0 100 80"><ellipse cx="45" cy="46" rx="30" ry="24" fill="#3a2a24"/><g class="a"><rect x="58" y="42" width="14" height="36" rx="7" fill="#2a1d19"/></g><g class="b"><rect x="22" y="42" width="14" height="36" rx="7" fill="#4a362e"/></g><circle cx="72" cy="30" r="18" fill="#3a2a24"/><ellipse cx="78" cy="35" rx="11" ry="10" fill="#8a6a5c"/><circle cx="76" cy="30" r="2.5"/><circle cx="85" cy="30" r="2.5"/><path d="M58 18Q70-4 86 16Z" fill="#d01828"/><rect x="57" y="15" width="31" height="6" rx="3" fill="#fff"/><circle cx="58" cy="17" r="5" fill="#fff"/></svg></div></div>
+<div id="menu">
+  <header><h1>Banana Tag</h1><p>Winterwald · VR &amp; PC</p></header>
+  <nav>
+    <button data-tab="play" class="on">Spielen</button><button data-tab="lobby">Lobby</button>
+    <button data-tab="advent">🎄 Advent</button><button data-tab="shop">Shop</button><button data-tab="settings">Einstellungen</button>
+  </nav>
+  <section id="play">
+    <label>Name <input id="name" maxlength="16" placeholder="Dein Affenname"></label>
+    <h3>Map</h3>
+    <div id="maps"></div>
+    <h3>Mitspieler-Bots</h3>
+    <div class="modes">
+      <button data-mode="off" aria-pressed="true"><b>Friedlich</b><span>Alle Bots sind normale Gorillas.</span></button>
+      <button data-mode="infect" aria-pressed="false"><b>Infektion</b><span>Ein Monster fängt alle. Wer erwischt wird, wird auch Monster. Keiner stirbt.</span></button>
+      <button data-mode="shift" aria-pressed="false"><b>Shapeshifter</b><span>Ein „Freund“ verwandelt sich in deiner Nähe.</span></button>
+      <button data-mode="hunt" aria-pressed="false"><b>Kopfjagd</b><span>90 Sekunden: möglichst viele Köpfe.</span></button>
+      <button data-mode="survive" aria-pressed="false"><b>Überleben</b><span>90 Sekunden nicht erwischen lassen.</span></button>
+    </div>
+    <button id="playBtn" class="big">Schnellspiel starten</button>
+    <button id="vrBtn" class="big" disabled>VR wird geprüft…</button>
+    <p id="msg"></p>
+    <p class="hint">VR: Mit den Händen abstoßen · Grip = klettern · Kopf greifen und wegziehen · Stick = drehen · B/Y = Menü<br>
+    Flachbild: WASD · Leertaste springen · Shift klettern · F = Kopf abreißen (alle Bots) · G = Bot grüßen (Shapeshifter: verwandeln) (VR: A-Knopf oder Hand über den Kopf) · Klick = Maus fangen</p>
+  </section>
+  <section id="lobby" hidden>
+    <div class="row"><input id="code" maxlength="8" placeholder="Lobby-Code"><button id="joinBtn">Beitreten / erstellen</button></div>
+    <label><input type="checkbox" id="priv"> neue Lobby privat</label>
+    <div class="row"><button id="startBtn">Infection starten</button><button id="leaveBtn">Verlassen</button></div>
+    <div id="roomInfo"></div>
+    <h3>Offene Lobbys</h3><div id="rooms"></div>
+  </section>
+  <section id="advent" hidden><p id="gift" aria-live="polite">Jeden Tag im Dezember ein neues Türchen. Verpasste kannst du nachholen.</p><div id="doors"></div></section>
+  <section id="shop" hidden><p>🍌 <b id="bananas">0</b> Bananen – verdienst du durch Punkte und versteckte goldene Bananen.</p><div id="items"></div></section>
+  <section id="settings" hidden>
+    <label>Grafik <select data-set="gfx"><option value="auto">Automatisch</option><option value="low">Niedrig (Quest)</option><option value="medium">Mittel</option><option value="high">Hoch</option><option value="ultra">Ultra (starker PC)</option></select></label>
+    <label>Tageszeit <select data-set="tod"><option value="cycle">Tag-Nacht-Wechsel</option><option value="morning">Morgen</option><option value="noon">Mittag</option><option value="evening">Sonnenuntergang</option><option value="night">Nacht</option></select></label>
+    <label>Musik <input type="range" data-set="music" min="0" max="1" step="0.1"></label>
+    <label>Effekte <input type="range" data-set="sfx" min="0" max="1" step="0.1"></label>
+    <label>Drehen <select data-set="turn"><option value="snap">Snap 45°</option><option value="smooth">Fließend</option><option value="off">Aus</option></select></label>
+    <label>Armlänge <input type="range" data-set="arm" min="0.9" max="1.6" step="0.05"></label>
+    <label>VR-Auflösung <select data-set="res"><option value="0.8">Leistung</option><option value="1">Normal</option><option value="1.2">Scharf</option></select></label>
+    <label><input type="checkbox" data-set="shadows"> Schatten</label>
+  </section>
+</div>
+<script type="module">
+// erst den Ladescreen zeichnen, dann die Welt bauen
+const load = document.querySelector('#loading');
+// Ladescreen zuerst; scheitert er, startet das Spiel trotzdem
+try { (await import('./js/loader.js')).startLoader(load); load.classList.add('three'); } catch (e) { console.warn('3D-Ladescreen:', e); }
+setTimeout(() => import('./js/main.js').catch(e => { document.querySelector('#loading p').textContent = 'Laden fehlgeschlagen: ' + e.message; }), 600);
+</script>
+</body>
+</html>
